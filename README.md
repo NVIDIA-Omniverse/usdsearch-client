@@ -1,4 +1,12 @@
 # usd-search-client
+
+> [!WARNING]
+> **This project is deprecated and is no longer maintained.**
+>
+> USD Search is now fully open source. Please use [NVIDIA-Omniverse/usd-search](https://github.com/NVIDIA-Omniverse/usd-search) instead.
+>
+> This client was generated from the USD Search 1.3 API and does not work with current servers (for example, `search_hybrid` fails with a `ValidationError` from 1.5.0 on). To call USD Search from code, [generate a client from the OpenAPI specification](https://github.com/NVIDIA-Omniverse/usd-search/blob/main/docs/api-clients.md) that matches your server version, using a tool such as [OpenAPI Generator](https://openapi-generator.tech), or call the REST API directly. This package was generated the same way.
+
 # USD Search API Overview
 **USD Search API** is a collection of cloud-native microservices that enable developers, creators, and workflow specialists to efficiently search through vast collections of OpenUSD data, images, and other assets using natural language or image-based inputs.
 With these production-ready microservices, developers can deploy USD Search API onto their own infrastructure. With USD Search API’s artificial intelligence (AI) features, you can quickly locate untagged and unstructured 3D data and digital assets, saving time navigating unstructured, untagged 3D data. USD Search API is capable of searching and indexing 3D asset databases, as well as navigating complex 3D scenes to perform spatial searches, without requiring manual tagging of assets.

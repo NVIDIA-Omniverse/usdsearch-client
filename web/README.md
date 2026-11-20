@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This project is deprecated and is no longer maintained.**
+>
+> USD Search is now fully open source. Please use [NVIDIA-Omniverse/usd-search](https://github.com/NVIDIA-Omniverse/usd-search) instead.
+>
+> This client was generated from the USD Search 1.3 API and does not work with current servers (for example, `search_hybrid` fails with a `ValidationError` from 1.5.0 on). To call USD Search from code, [generate a client from the OpenAPI specification](https://github.com/NVIDIA-Omniverse/usd-search/blob/main/docs/api-clients.md) that matches your server version, using a tool such as [OpenAPI Generator](https://openapi-generator.tech), or call the REST API directly.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

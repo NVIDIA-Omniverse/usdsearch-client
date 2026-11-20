@@ -68,3 +68,5 @@ target/
 .idea/
 .notebooks
 .DS_Store
+
+core
